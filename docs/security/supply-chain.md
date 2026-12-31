@@ -88,8 +88,8 @@ builds, publication triggers, metadata retention and consumer guidance.
 **Verify an image:**
 
 ```sh
-cosign verify --key cosign.pub --insecure-ignore-tlog=true ghcr.io/defenseunicorns-labs/opentrack@<digest>
-docker buildx imagetools inspect ghcr.io/defenseunicorns-labs/opentrack@<digest> --format '{{ json .Provenance }}'
+cosign verify --key cosign.pub --insecure-ignore-tlog=true ghcr.io/kineticlogic-io/opentrack@<digest>
+docker buildx imagetools inspect ghcr.io/kineticlogic-io/opentrack@<digest> --format '{{ json .Provenance }}'
 ```
 
 **The key:**
